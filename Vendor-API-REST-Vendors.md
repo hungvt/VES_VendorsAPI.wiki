@@ -1,5 +1,4 @@
-# REST API: Vendors
-================
+## REST API: Vendors
 
 ### URI: /vendors
 Allows you to retrieve vendors.
