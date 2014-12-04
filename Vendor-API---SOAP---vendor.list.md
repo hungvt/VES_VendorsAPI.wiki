@@ -1,7 +1,7 @@
 ### Resource: vendor
 
 #### Method:
-* vendor.items (SOAP V1)
+* vendor.list (SOAP V1)
 
 Retrieve the list of products of a vendor using filters
 
@@ -63,7 +63,7 @@ $complexFilter = array(
         )
     )
 );
-$result = $client->catalogProductList($session, $complexFilter);
+$result = $client->vendorVendorList($session, $complexFilter);
 
 var_dump ($result);
 ```
@@ -74,7 +74,7 @@ $proxy = new SoapClient('http://magentohost/api/v2_soap/?wsdl');
 
 $sessionId = $proxy->login((object)array('username' => 'apiUser', 'apiKey' => 'apiKey'));
 
-$result = $proxy->catalogProductList((object)array('sessionId' => $sessionId->result, 'filters' => null));
+$result = $proxy->vendorVendorList((object)array('sessionId' => $sessionId->result, 'filters' => null));
 var_dump($result->result);
 ```
 
