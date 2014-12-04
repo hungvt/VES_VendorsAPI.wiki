@@ -8,3 +8,5 @@
   <li><a href="#">vendor.deleteProduct</a> Delete a product of a vendor</a>
 </ul>
 
+### Available REST APIs
+
