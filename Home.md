@@ -1,11 +1,11 @@
 
 <h3>Available SOAP methods</h3>
 <ul>
-  <li><a href="#">vendor.list</a> Retrieve the list of products of a vendor using filters</li>
-  <li><a href="#">vendor.info</a> Retrieve all information about vendor</li>
-  <li><a href="#">vendor.createProduct</a> Create a product of a vendor</li>
-  <li><a href="#">vendor.updateProduct</a> Update a product info of a vendor</li>
-  <li><a href="#">vendor.deleteProduct</a> Delete a product of a vendor</a></li>
+  <li><a href="https://github.com/hungvt/VES_VendorsAPI/wiki/Vendor-API---SOAP---vendor.list">vendor.list</a> Retrieve the list of products of a vendor using filters</li>
+  <li><a href="https://github.com/hungvt/VES_VendorsAPI/wiki/Vendor-API---SOAP---vendor.info">vendor.info</a> Retrieve all information about vendor</li>
+  <li><a href="https://github.com/hungvt/VES_VendorsAPI/wiki/Vendor-API---SOAP---vendor.createProduct">vendor.createProduct</a> Create a product of a vendor</li>
+  <li><a href="https://github.com/hungvt/VES_VendorsAPI/wiki/Vendor-API---SOAP---vendor.updateProduct">vendor.updateProduct</a> Update a product info of a vendor</li>
+  <li><a href="https://github.com/hungvt/VES_VendorsAPI/wiki/Vendor-API---SOAP---vendor.deleteProduct">vendor.deleteProduct</a> Delete a product of a vendor</a></li>
 
 <li><a href="#">vendor_order.list</a> Retrieve the list of vendor orders using filters</a></li>
 <li><a href="#">vendor_order.info</a> Retrieve the vendor order information</a></li>
